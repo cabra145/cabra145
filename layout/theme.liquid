@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ page_title }} | {{ shop.name }}</title>
+    {{ content_for_header }}
+    {{ 'theme.css' | asset_url | stylesheet_tag }}
+    {{ 'theme.js' | asset_url | script_tag }}
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="brand">{{ shop.name }}</h1>
+        <nav>
+          <a href="/">Inicio</a>
+          <a href="/collections/all">Productos</a>
+          <a href="/cart">Carrito</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      {{ content_for_layout }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© {{ 'now' | date: '%Y' }} {{ shop.name }} · Belleza que inspira.</p>
+      </div>
+    </footer>
+  </body>
+</html>
