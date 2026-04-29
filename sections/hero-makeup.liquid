@@ -1,0 +1,20 @@
+<section class="hero">
+  <div class="container hero__content">
+    <h2>{{ section.settings.title }}</h2>
+    <p>{{ section.settings.subtitle }}</p>
+    <a class="btn" href="{{ section.settings.button_link }}">{{ section.settings.button_label }}</a>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Hero Maquillaje",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Título", "default": "Descubre tu mejor versión" },
+    { "type": "textarea", "id": "subtitle", "label": "Subtítulo", "default": "Labiales, bases, sombras y más con estilo premium." },
+    { "type": "text", "id": "button_label", "label": "Texto del botón", "default": "Comprar ahora" },
+    { "type": "url", "id": "button_link", "label": "Enlace del botón", "default": "/collections/maquillaje" }
+  ],
+  "presets": [{ "name": "Hero Maquillaje" }]
+}
+{% endschema %}
